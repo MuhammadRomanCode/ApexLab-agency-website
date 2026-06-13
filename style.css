@@ -1,0 +1,224 @@
+* {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    background-color: #dacea4 !important;
+}
+.yellow-bg{
+    background-color: #f3eac8a8 !important;
+}
+
+.golden-clr {
+    color: #FFC900;
+}
+
+.navbar-toggler-icon {
+    color: white !important;
+    background-color: white;
+}
+
+.nav-item {
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-item:hover a {
+    color: #fdfdfd;
+}
+
+.nav-item:hover::before {
+    width: 100%;
+    transition: 0.3s;
+}
+
+.nav-item::before {
+    content: '';
+    position: absolute;
+    bottom: 0px;
+    height: 2px;
+    background-color: #FFC900;
+    width: 0px;
+}
+
+.hero {
+    height: 90vh;
+    width: 100%;
+    background: url("./Assets/team\ image\ copy.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.background-darkest {
+    background-color: black;
+}
+
+.home {
+    height: 100%;
+    width: 100%;
+    background: url("./Assets/bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.8;
+}
+
+@media (min-width: 300px) and (max-width: 768px) {
+    .hero {
+        background: url("./Assets/Teamimage3.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .home {
+        background: url("./Assets/bg-portrait.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .text {
+        width: 280px !important;
+    }
+    .w-lg-50{
+        width: 300px;
+        height: 200px;
+    }
+}
+
+.text {
+    width: 800px;
+}
+
+.heading {
+    font-size: clamp(2.5rem, 4vw, 5rem);
+}
+
+@media (min-width: 768px) and (max-width: 900px) {
+    .text {
+        width: 500px;
+    }
+
+      .width-lg-50{
+        width: 450px !important;
+        height: 250px !important;
+    }
+}
+
+.my-responsive-text {
+    font-size: 1rem;
+}
+
+@media (min-width: 576px) {
+    .my-responsive-text {
+        font-size: 1.25rem;
+    }
+}
+
+.w-lg-50{
+    width: 50% !important;
+}
+
+@media (min-width: 1000px) and (max-width: 1300px) {
+    .w-lg-50{
+        width: 500px !important;
+        height: 400px !important;
+    }
+}
+@media (min-width: 1300px){
+    .w-lg-50{
+        width: 100% !important;
+    }
+}
+.about-us {
+    width: 90vw;
+    height: fit-content;
+    background: linear-gradient(135deg,
+            #000000 0%,
+            #050505 45%,
+            #1A1600 75%,
+            #6B5500 90%,
+            #FFC900 100%);
+    margin-top: 150px !important;
+}
+.scroll-container {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+#tag{
+    transform: translate(-17%, -100%);
+}
+.bg-gradient{
+     background: linear-gradient(135deg,
+            #000000 0%,
+            #050505 45%,
+            #1A1600 75%,
+            #6B5500 90%,
+            #FFC900 100%) !important;
+}
+.images img{
+transition: 0.3s;
+}
+.images img:hover{
+border: 1px solid black;
+transform: scale(1.05);
+transition: 0.3s;
+}
+.card{
+    transition: 0.3s;
+    cursor: pointer;
+}
+.card:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.height{
+    height: 300px;
+    width: 300px;
+}
+
+.swiper-slide {
+  width: 350px;
+  max-width: 100%;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  
+  transform: scale(0.85);
+  filter: blur(4px);
+  opacity: 0.6;
+}
+
+.swiper-slide-active {
+  transform: scale(1);
+  filter: blur(0px);
+  opacity: 1;
+}
+
+.swiper-pagination {
+  bottom: 0px !important;
+}
+.FAQs{
+    margin: 8% 10% !important;
+}
+.footer li{
+    cursor: pointer;
+    position: relative;
+}
+.footer li::before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #FFC900;
+    transition: 0.3s;
+}
+.footer li:hover::before{
+    width: 100%;
+    transition: 0.3s;
+}
+.footer-links{
+transition: 0.3s;
+cursor: pointer;
+}
+.footer-links:hover{
+    transform: scale(1.1);
+    color: #FFC900 !important;
+}
